@@ -1,0 +1,48 @@
+{
+  "protocol": "Sovereign Cognitive & Verifiable Execution Protocol (SCVEP)",
+  "version": "0.1.0",
+  "creator": "Joseph Ayomide Saidu (@saidujoseph260)",
+  "genesis_authority_id": "local-hmac:88bd62e3e10a125ce472ca612080217a9fccc3008e998a590b1cb822c0c79f1e",
+  "sealed_at_utc": "2026-11-27T19:19:48Z",
+  "release_merkle_root": "1f9fe08fdf5905bf5df031c6c2c3a85555aabc2bc2ca468bc7ecd246dbc70ecd",
+  "file_count": 7,
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 2705,
+      "sha256": "f24ee25ffa315541aaf6bd166fff001919749b3c4052bfd9f8f8d98ae0e50b1d"
+    },
+    {
+      "file": "crypto_core.py",
+      "bytes": 7807,
+      "sha256": "cabebc26e4df1c2590f8ec72cfb6ae5bd693f11d1d0facfb8e89c0b610074875"
+    },
+    {
+      "file": "firewall_core.py",
+      "bytes": 21049,
+      "sha256": "3d470f18d024a78f05088583cff172ff8ffdf11979676920e2043ae8858371b7"
+    },
+    {
+      "file": "genesis_anchor.py",
+      "bytes": 10691,
+      "sha256": "3d1131d736d7fd305ca19c2f0e5892a5bc15b785bf44786633a40832c5ae2383"
+    },
+    {
+      "file": "model_bridge.py",
+      "bytes": 12848,
+      "sha256": "8de53820be47f81b7a9cb284726a191cc6a5d6128422bc981ffb90a1841c25e9"
+    },
+    {
+      "file": "scvep_cli.py",
+      "bytes": 14187,
+      "sha256": "d76f5ea79a8f623ad8990f38e0572f5f465eff9c5c7e0db32088013d3f65d891"
+    },
+    {
+      "file": "vault_core.py",
+      "bytes": 16485,
+      "sha256": "e6c4a49d4fb5a59f891e0ab1af974209bcfbaaf1ef9b6719fe18742eb2e0e09b"
+    }
+  ],
+  "manifest_sha256": "4358326af5327cfc9f1637891677672b5ffa7cd684b56354edc37cd4027a462f",
+  "genesis_signature": "local-hmac:ad3bc2506c507119d4c79abaf5e4448b7760ac348163d4d3c7bca1344af6a2f3"
+}

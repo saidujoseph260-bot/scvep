@@ -1,0 +1,27 @@
+SCVEP SOVEREIGN SOURCE LICENSE (SSSL-1.0)
+Copyright (c) 2026 Joseph Ayomide Saidu (@saidujoseph260). All Rights Reserved.
+Protocol Name & Trademarks: SCVEP(TM), Sovereign Cognitive & Verifiable Execution Protocol(TM)
+
+1. DEFINITIONS
+"Licensor" means Joseph Ayomide Saidu (@saidujoseph260), creator and sole owner of SCVEP.
+"Licensed Work" means the SCVEP protocol specification, cryptographic schemas, reference source code, and accompanying documentation.
+"Permitted Personal Use" means local, single-user, non-commercial execution, academic research, or evaluation on a user's own personal device.
+"Commercial or Hosted Use" means any deployment, integration, SaaS offering, multi-tenant server, enterprise workflow, or commercial product that incorporates, hosts, or exposes the Licensed Work to third parties or internal business operations for commercial advantage.
+
+2. GRANT OF RIGHTS (FREE FOR INDIVIDUALS & BUILDERS)
+Subject to strict compliance with Sections 3 and 4, Licensor grants you a worldwide, royalty-free, non-exclusive, revocable license to:
+(a) Copy, inspect, and execute the Licensed Work for Permitted Personal Use; and
+(b) Build external applications that interface with the Licensed Work's public client schemas, provided every instance displays intact copyright notices and valid Genesis Conformance metadata issued by Licensor.
+
+3. STRICT RESTRICTIONS (ANTI-THEFT & COMMERCIAL PROTECTION)
+You are expressly prohibited from doing any of the following without a separate, signed Commercial License Agreement from Licensor:
+(a) Making any Commercial or Hosted Use of the Licensed Work;
+(b) Offering SCVEP memory vaults, context firewalls, or execution verification ledgers as a managed cloud service, API, or paid product;
+(c) Removing, obscuring, or altering Licensor's copyright notices, author identifiers, canonical schema namespaces ("scvep.*"), or Genesis Authority verification headers; or
+(d) Rebranding, white-labeling, or claiming authorship of the Licensed Work or any derivative protocol.
+
+4. TRADEMARKS & GENESIS AUTHORITY
+This License grants no rights to use the names "SCVEP", "Sovereign Cognitive & Verifiable Execution Protocol", or "@saidujoseph260" to endorse derivative works without Licensor's written permission. Official verification of SCVEP execution receipts requires a cryptographic Conformance Certificate signed by Licensor's Master Genesis Key.
+
+5. TERMINATION & DISCLAIMER
+Any breach of this License automatically and immediately terminates all rights granted to you hereunder. THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. For commercial licensing inquiries, contact Joseph Ayomide Saidu (@saidujoseph260).

@@ -1,0 +1,32 @@
+# =====================================================================
+# SCVEP v0.1 SECURITY SHIELD — NEVER COMMIT PRIVATE KEYS OR VAULT DATA
+# =====================================================================
+*.secret
+*.seed
+*.db
+*.db-wal
+*.db-shm
+*.ots
+*.zip
+*.7z
+
+# Local demo & audit artifacts
+scvep_demo*
+scvep_stage3*
+scvep_sovereign*
+escrow_demo*
+veritas_demo*
+veritas_oracle*
+scvep_audit_proof.json
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
