@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you reference, study, or build upon the Sovereign Cognitive & Verifiable Execution Protocol (SCVEP), please cite it using the metadata below."
+type: software
+title: "Sovereign Cognitive & Verifiable Execution Protocol (SCVEP)"
+abstract: >-
+  A zero-dependency, model-agnostic cryptographic protocol that decouples persistent
+  human-AI memory from inference compute providers via a local-first encrypted Merkle-DAG
+  vault, a session-scoped HMAC Context Firewall, a hash-chained Verifiable Execution Ledger,
+  and a zero-knowledge institutional clearinghouse.
+authors:
+  - family-names: "Saidu"
+    given-names: "Joseph Ayomide"
+    alias: "saidujoseph260"
+    affiliation: "AYO Sovereign Labs / VendorDesk"
+    country: "NG"
+version: "0.1.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/saidujoseph260-bot/scvep"
+url: "https://github.com/saidujoseph260-bot/scvep"
+license-url: "https://github.com/saidujoseph260-bot/scvep/blob/main/LICENSE"
+keywords:
+  - "sovereign-ai"
+  - "cryptography"
+  - "merkle-dag"
+  - "zero-knowledge"
+  - "verifiable-execution"
+  - "context-firewall"
+  - "ai-security"
+  - "python"
+preferred-citation:
+  type: standard
+  title: "Sovereign Cognitive & Verifiable Execution Protocol (SCVEP) v0.1 Technical Specification"
+  authors:
+    - family-names: "Saidu"
+      given-names: "Joseph Ayomide"
+  version: "0.1.0"
+  year: 2026
+  date-released: "2026-11-28"
+  url: "https://github.com/saidujoseph260-bot/scvep"
